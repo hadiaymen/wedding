@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Wedding Invitation | Dr Shamna Sherin & Dr Ashique</title>
+    <meta
+      name="description"
+      content="You are warmly invited to the wedding celebration of Dr Shamna Sherin and Dr Ashique on August 8th at Airport Garden Convention Centre."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Wedding Invitation | Dr Shamna Sherin & Dr Ashique" />
+    <meta
+      property="og:description"
+      content="August 8th, 10:00 AM - 2:00 PM at Airport Garden Convention Centre."
+    />
+    <meta property="og:image" content="assets/floral-envelope-bg-rich.png" />
+    <meta name="theme-color" content="#c8a85b" />
+    <link rel="preload" href="assets/floral-envelope-bg-rich.png" as="image" />
+    <link rel="preload" href="style.css" as="style" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="invite-shell" id="top">
+      <section class="cover" aria-label="Opening invitation">
+        <div class="cover__glow"></div>
+        <button class="envelope" id="openInvite" type="button" aria-label="Open invitation">
+          <span class="envelope__flap"></span>
+          <span class="envelope__body">
+            <span class="seal">S&nbsp;&amp;&nbsp;A</span>
+            <span class="cover__hint">Tap to open</span>
+          </span>
+        </button>
+        <p class="cover__eyebrow">Tap open invitation</p>
+      </section>
+
+      <section class="page page--intro reveal">
+        <p class="bismillah" data-field="bismillahArabic"></p>
+        <p class="overline">In the name of Allah</p>
+        <h2 data-field="openingLine"></h2>
+        <p class="message" data-field="invitationMessage"></p>
+        <div class="parents">
+          <p><span>Bride's parents</span><strong data-field="brideParents"></strong></p>
+          <p><span>Groom's parents</span><strong data-field="groomParents"></strong></p>
+        </div>
+        <a class="scroll-cue" href="#couple" aria-label="Scroll to invitation details">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="page page--couple reveal" id="couple">
+        <p class="overline">Together with family</p>
+        <h2>
+          <span data-field="brideName"></span>
+          <small>&amp;</small>
+          <span data-field="groomName"></span>
+        </h2>
+        <figure class="photo-frame" id="couplePhotoFrame" hidden>
+          <img id="couplePhoto" alt="Couple photo" />
+        </figure>
+        <p class="message" data-field="closingLine"></p>
+      </section>
+
+      <section class="page page--date reveal" id="dateReveal">
+        <p class="overline">Save the date</p>
+        <div class="scratch-card" id="scratchCard">
+          <div class="date-card">
+            <span class="date-card__label">Revealed with love</span>
+            <strong data-field="dateDisplay"></strong>
+            <em data-field="timeDisplay"></em>
+          </div>
+          <canvas id="scratchCanvas" aria-label="Scratch to reveal the wedding date"></canvas>
+          <p class="scratch-help">Scratch here</p>
+        </div>
+        <div class="petal-stage" id="petalStage" aria-hidden="true"></div>
+      </section>
+
+      <section class="page page--countdown reveal">
+        <p class="overline">The celebration begins in</p>
+        <div class="countdown" aria-live="polite">
+          <div><strong id="days">00</strong><span>Days</span></div>
+          <div><strong id="hours">00</strong><span>Hours</span></div>
+          <div><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+      </section>
+
+      <section class="page page--venue reveal">
+        <p class="overline">Venue</p>
+        <h2 data-field="venueName"></h2>
+        <p class="message">
+          <span data-field="dateDisplay"></span> · <span data-field="timeDisplay"></span>
+        </p>
+        <a class="map-button" id="mapButton" href="https://maps.app.goo.gl/AntuJJDwWeF38u8P8" target="_blank" rel="noreferrer">
+          Open map
+        </a>
+      </section>
+    </main>
+
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle background music">
+      Music
+    </button>
+    <audio id="bgMusic" preload="auto" loop></audio>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
